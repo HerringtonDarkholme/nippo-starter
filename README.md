@@ -57,7 +57,7 @@ and the [design](https://herringtondarkholme.github.io/nippo/docs/design/index.h
 ## With an AI agent
 
 Most agents don't know hd yet, so the project carries two skills in `.agents/skills/`: `hd-lang`
-for the language and `nippo` for videos. `.claude/skills/` links to them for Claude Code, and
+for the language and `nippo` ([nippo-skill](https://github.com/HerringtonDarkholme/nippo-skill)) for videos. `.claude/skills/` links to them for Claude Code, and
 [AGENTS.md](AGENTS.md) tells any agent how to work here. Ask for the video you want.
 
 `npx skills update` brings both skills up to date; `skills-lock.json` records their versions.

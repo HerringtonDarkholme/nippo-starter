@@ -8,10 +8,10 @@
       "sourceType": "github"
     },
     "nippo": {
-      "commit": "d2a77d0be886d2630ea66749f9cf759800bad6f0",
-      "computedHash": "e404c2e6d1e72acabeea76d58a0948a327046e93c485e44e69e86a232e06141c",
+      "commit": "4f6253e0fc9ae1d71d71adc738f0a69b648a16ac",
+      "computedHash": "dd40eb08d263e6fd0e7a6f4d716126d970098d180ad6622e45a62c7a2e67d899",
       "skillPath": "skills/nippo/SKILL.md",
-      "source": "HerringtonDarkholme/nippo",
+      "source": "HerringtonDarkholme/nippo-skill",
       "sourceType": "github"
     }
   },
