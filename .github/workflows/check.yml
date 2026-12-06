@@ -16,6 +16,6 @@ jobs:
       - uses: actions/checkout@v7
       - uses: HerringtonDarkholme/setup-hd@v1
         with:
-          version: v0.0.9
+          version: v0.0.10
       - run: hd check
       - run: hd test

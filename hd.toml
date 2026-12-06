@@ -18,6 +18,6 @@ Http = false
 "dep.nippo.native.Output" = true
 
 [dependencies]
-# nippo's newest release. hd 0.0.10 and later also download its prebuilt
-# renderer for this machine and pin the renderer's hash in hd.sum.
+# nippo's newest release. hd fetch also downloads its prebuilt renderer for
+# this machine, which must match the hash hd.sum holds for it.
 nippo = "github.com/HerringtonDarkholme/nippo@0.1.0"
