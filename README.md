@@ -24,12 +24,9 @@ Or press **Use this template** on GitHub, clone your copy, and start from `hd fe
 Intel, Linux on x86_64 and arm64). `hd.sum` already holds each renderer's hash, so a download that
 doesn't match is refused. Commit `hd.sum`.
 
-On other platforms, nippo's installer makes the same project and builds the renderer, which
-needs [Rust](https://rustup.rs):
-
-```sh
-curl -fsSL https://raw.githubusercontent.com/HerringtonDarkholme/nippo/main/install.sh | sh -s my-video
-```
+On other platforms, no release carries a renderer, so build one from nippo's source:
+[getting started](https://herringtondarkholme.github.io/nippo/docs/getting-started.html#on-another-platform)
+shows how.
 
 ## Work on it
 
