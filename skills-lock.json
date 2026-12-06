@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "hd-lang": {
+      "commit": "bb010c4ef0b9e3af7aa793ad41c0eab7a212d872",
+      "computedHash": "42f34de5c00d69362fd2a83dbbad12d746b93730c7243a4b37e4af56de8ba683",
+      "skillPath": "skills/hd-lang/SKILL.md",
+      "source": "HerringtonDarkholme/hd-skill",
+      "sourceType": "github"
+    },
+    "nippo": {
+      "commit": "d2a77d0be886d2630ea66749f9cf759800bad6f0",
+      "computedHash": "e404c2e6d1e72acabeea76d58a0948a327046e93c485e44e69e86a232e06141c",
+      "skillPath": "skills/nippo/SKILL.md",
+      "source": "HerringtonDarkholme/nippo",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

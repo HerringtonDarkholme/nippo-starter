@@ -56,11 +56,8 @@ and the [design](https://herringtondarkholme.github.io/nippo/docs/design/index.h
 
 ## With an AI agent
 
-Install the skills for hd and nippo, then ask for the video you want:
+Most agents don't know hd yet, so the project carries two skills in `.agents/skills/`: `hd-lang`
+for the language and `nippo` for videos. `.claude/skills/` links to them for Claude Code, and
+[AGENTS.md](AGENTS.md) tells any agent how to work here. Ask for the video you want.
 
-```sh
-npx skills add HerringtonDarkholme/hd-skill
-npx skills add HerringtonDarkholme/nippo
-```
-
-[AGENTS.md](AGENTS.md) tells an agent how to work in this project.
+`npx skills update` brings both skills up to date; `skills-lock.json` records their versions.

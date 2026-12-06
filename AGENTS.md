@@ -2,8 +2,8 @@
 
 This is a [nippo](https://herringtondarkholme.github.io/nippo/) video project, written in hd.
 
-- Use the `hd-lang` and `nippo` skills. If they aren't installed:
-  `npx skills add HerringtonDarkholme/hd-skill` and `npx skills add HerringtonDarkholme/nippo`.
+- hd is a new language: read the skills in `.agents/skills/` before writing code.
+  `hd-lang/SKILL.md` covers hd, and `nippo/SKILL.md` covers nippo videos.
 - Each video is a module in `src/` with a `project()`, listed in `src/main.hd`.
 - After every change: `hd check`, then `hd test`, then `hd run --release -- check NAME`.
 - Look before rendering: `hd run --release -- still NAME --at MS --out frame.png`, and open the
