@@ -23,7 +23,7 @@ in [`src/examples/`](https://github.com/HerringtonDarkholme/nippo/tree/examples/
 
 | Name | What |
 | --- | --- |
-| `ms(n)`, `sec(n)` | a `Time`; add, subtract, and multiply by `i64` |
+| `250ms`, `2sec`; `ms(n)`, `sec(n)` | a `Time`, as a literal or from an `i64`; import `ms` and `sec` from nippo for either. Add, subtract, and multiply by `i64` |
 | `now()` | the frame's time on the nearest clock |
 | `progress(start, end, ease=.EaseOut)` | 0 → 1 across a window; `Ease`: `.Linear`, `.EaseIn`, `.EaseOut`, `.EaseInOut`, `.Bezier(...)`, steps |
 | `Spring { stiffness, damping, mass }.at(elapsed)` | a spring's value, 0 → 1; `.settle()` is when it rests |
