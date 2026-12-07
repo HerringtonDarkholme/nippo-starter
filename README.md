@@ -7,7 +7,7 @@ every frame is a function of time, drawn on the GPU.
 
 ## Start
 
-You need [hd](https://github.com/HerringtonDarkholme/hd-lang) 0.0.10 or later, `ffmpeg`, and a
+You need [hd](https://github.com/HerringtonDarkholme/hd-lang) 0.0.11 or later, `ffmpeg`, and a
 GPU (Metal, Vulkan or DX12).
 
 ```sh
