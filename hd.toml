@@ -20,4 +20,4 @@ Http = false
 [dependencies]
 # nippo's newest release. hd fetch also downloads its prebuilt renderer for
 # this machine, which must match the hash hd.sum holds for it.
-nippo = "github.com/HerringtonDarkholme/nippo@0.2.2"
+nippo = "github.com/HerringtonDarkholme/nippo@0.2.3"
