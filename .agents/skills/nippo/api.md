@@ -75,7 +75,7 @@ Prepared in `build!`, with `?` on each:
 | `prepare_image!(path)` → `Still`, `.draw(width=)` | PNG or JPEG; list it in `.images([...])` |
 | `prepare_footage!(path)` → `Footage`, `.play(width=)`, `.sound()` | a video file. `footage.hd`, `wall.hd` |
 | `audio_file!(path)` → `AudioClip` | any audio ffmpeg reads; `.at(t)`, `.from(t)`, `.gain_db(db)`, `.fade_out(t)` |
-| `prepare_svg!(path)` → `Svg`, `.draw(fn(id, node) -> Node)`; `trace(node, fraction)` | an SVG, its parts by id; draw-on strokes. `diagram.hd` |
+| `prepare_svg!(path)` → `Svg`, `.draw(fn(id, node) -> Node)`; `trace(&node, fraction)` | an SVG, its parts by id; draw-on strokes. `diagram.hd` |
 
 ## Charts, Code, Math, Speech, Particles
 

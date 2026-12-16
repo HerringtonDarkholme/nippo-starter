@@ -16,7 +16,7 @@ neither Python nor Rust. This skill covers what nippo adds.
 ## Start
 
 ```sh
-hd new -t HerringtonDarkholme/nippo-starter my-video   # hd 0.0.11 or later
+hd new -t HerringtonDarkholme/nippo-starter my-video   # hd 0.0.12 or later
 cd my-video
 hd fetch                                   # nippo, and its renderer for this machine
 hd test                                    # the starter's tests
@@ -132,6 +132,8 @@ and import `pkg.prelude`; in a project, import the same names from
 | `private-module` for `dep.nippo.something` | import from `dep.nippo` itself: `use dep.nippo.{Clip}` |
 | text draws in a system face, not yours, with no error (`check` passes too) | `font=` must equal a `family` in `fonts()` exactly; look at a still to catch it |
 | `there is no image called "assets/logo.png"` from `check`, `still` or `render` | list every prepared image the frames draw: `.images([logo, photo])` |
+| `cannot move a shared capture` on `.images([logo])` after a scene draws `logo` | the scene keeps `logo`, so give the video its own copy: `.images([logo.clone()])` |
+| `cannot move a closure capture`, or `local-reference-escapes` in a view's block | a view runs every frame and can't give its captures away or keep a `&`: box what it reads once, `a := box(prepare!()?)`, and take `a: *Assets` |
 | `type-mismatch: expected f64, found an integer literal` | sizes and positions are `f64`: write `120.0` |
 | `` `ms` is not defined; add `use std.time.ms` ``, or `expected Time, found Duration` | `250ms` and `2sec` need nippo's `ms` and `sec` imported: `use dep.nippo.{ms, sec}`. Don't take the fix: std's `ms` makes a `Duration`, not a `Time` |
 | `type-mismatch` on arithmetic with a loop index | convert it: `f64(i) * 180.0`, `150ms * i64(i)` |

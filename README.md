@@ -20,8 +20,8 @@ hd run --release -- render hello --out hello.mp4
 
 Or press **Use this template** on GitHub, clone your copy, and start from `hd fetch`.
 
-`hd fetch` downloads nippo and the renderer built for your machine (macOS on Apple silicon and
-Intel, Linux on x86_64 and arm64). `hd.sum` already holds each renderer's hash, so a download that
+`hd fetch` downloads nippo and the renderer built for your machine (macOS on Apple silicon,
+Linux on x86_64 and arm64). `hd.sum` already holds each renderer's hash, so a download that
 doesn't match is refused. Commit `hd.sum`.
 
 On other platforms, no release carries a renderer, so build one from nippo's source:
