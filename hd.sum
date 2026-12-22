@@ -1,5 +1,7 @@
-github.com/HerringtonDarkholme/nippo@0.2.5 h1:aSLHTpactzZdCM+SnXFw9z5VKHDPWIwp+cYsyh+Hk8M=
-github.com/HerringtonDarkholme/nippo@0.2.5/hd.toml h1:C6pEGTASZk+KxqTmnqO38D4WcAkHYB0MMU1BwRfdAgw=
-github.com/HerringtonDarkholme/nippo@0.2.5/native/aarch64-apple-darwin-libhd_motion.dylib sha256:96997edd008d52d88b23efe78c7cab4727594ee5c7a745da4808c90f9ba07702
-github.com/HerringtonDarkholme/nippo@0.2.5/native/aarch64-unknown-linux-gnu-libhd_motion.so sha256:34e39df46f52707ba084a1e3f455a7faf93e7a78eaf59ca753f30741ca9117b6
-github.com/HerringtonDarkholme/nippo@0.2.5/native/x86_64-unknown-linux-gnu-libhd_motion.so sha256:96f9d915e763ffe115afb0d4465ffb821aa8bde1e80de934f1bb383a7652d18a
+github.com/HerringtonDarkholme/image-hd@0.1.0 h1:NwaDTb8ZUOueJDOllnoueYgvAcav/uu4qzCc2St/ahs=
+github.com/HerringtonDarkholme/image-hd@0.1.0/hd.toml h1:npuzg1vu4HPWO7dhtVrZkT4HcGkWhqB4Bsif7D2PIoA=
+github.com/HerringtonDarkholme/nippo@0.3.0 h1:a3EwCNQXU+o1uBotJp0k5bEXrFCLC3OFyp2YesyS48Q=
+github.com/HerringtonDarkholme/nippo@0.3.0/hd.toml h1:6m6jVGeqyDqNg/tMEXlwgu6Z7LTq8zkxJzvGiul9vKE=
+github.com/HerringtonDarkholme/nippo@0.3.0/native/aarch64-apple-darwin-libhd_motion.dylib sha256:979e08a66ac27858e4e89dbc2780a9c9add57869ceb505ca6907390c6599b972
+github.com/HerringtonDarkholme/nippo@0.3.0/native/aarch64-unknown-linux-gnu-libhd_motion.so sha256:e87c1a010b7083caf8078a1d2c57b4d9e76f491e8a45898501277a0bc5b4724a
+github.com/HerringtonDarkholme/nippo@0.3.0/native/x86_64-unknown-linux-gnu-libhd_motion.so sha256:514c5422dc92b171c9f7169db8f9c0cda81843a6b7a17bbf603e895361cde75a

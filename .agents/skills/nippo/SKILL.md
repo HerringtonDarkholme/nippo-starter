@@ -141,7 +141,7 @@ and import `pkg.prelude`; in a project, import the same names from
 | `binding-not-yet-visible` | module constants are bound in order: move the constant above its first use |
 | a motion jumps instead of easing | its `progress` window is too short, or starts before the clip's clock does: each clip's time starts at 0 |
 | a frame looks right alone but wrong in the film | check the frames on both sides of each cut: `series` overlaps clips by `overlap` |
-| an image file is refused while preparing | images are PNG or JPEG; convert others with ffmpeg first |
+| an image file is refused while preparing | images are PNG, JPEG or still WebP; convert others with ffmpeg first, and re-export a damaged one |
 
 ## Style
 

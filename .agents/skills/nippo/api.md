@@ -72,7 +72,7 @@ Prepared in `build!`, with `?` on each:
 | Name | What |
 | --- | --- |
 | `FontSet::of([FontFace { family, path, hash }])` | fonts: `.ttf`, `.otf`, `.ttc` |
-| `prepare_image!(path)` → `Still`, `.draw(width=)` | PNG or JPEG; list it in `.images([...])` |
+| `prepare_image!(path)` → `Still`, `.draw(width=)` | PNG, JPEG or still WebP; list it in `.images([...])` |
 | `prepare_footage!(path)` → `Footage`, `.play(width=)`, `.sound()` | a video file. `footage.hd`, `wall.hd` |
 | `audio_file!(path)` → `AudioClip` | any audio ffmpeg reads; `.at(t)`, `.from(t)`, `.gain_db(db)`, `.fade_out(t)` |
 | `prepare_svg!(path)` → `Svg`, `.draw(fn(id, node) -> Node)`; `trace(&node, fraction)` | an SVG, its parts by id; draw-on strokes. `diagram.hd` |
